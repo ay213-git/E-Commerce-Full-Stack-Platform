@@ -1,4 +1,3 @@
-export default apiSlice;
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 import { cleareToken } from "../features/auth/authSlice";
 
