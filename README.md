@@ -24,8 +24,7 @@ Database Optimization: High-performance database queries optimized for efficienc
 Tech Stack
 Frontend: React.js, Redux Toolkit
 
-Backend: Node.js / .NET Core (based on project architecture)
-
+Backend: Node.js
 Security: JWT, bcrypt
 
 Database: NoSQL with optimized query logic
