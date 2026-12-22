@@ -1,4 +1,4 @@
-<!-- E-Commerce Full-Stack Platform
+E-Commerce Full-Stack Platform
 A comprehensive, end-to-end web application developed with a focus on security, scalable state management, and efficient logistics. This platform provides a seamless shopping experience for users and a robust management interface for administrators.
 
 Key Features
